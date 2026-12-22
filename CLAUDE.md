@@ -41,7 +41,7 @@ my-journey/
 │   ├── trip-sharing/       # 여행 공유 (Supabase 시)
 │   └── weather-currency/   # 날씨+환율 (완료)
 ├── docs/                   # 디자인 시스템, 계획서
-└── trips/                  # 레거시 HTML 여행 (2025-osaka 등)
+└── trips/                  # 레거시 HTML 여행 (2026-osaka 등)
 ```
 
 ## AI 기능

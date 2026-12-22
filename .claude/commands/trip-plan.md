@@ -33,6 +33,6 @@
 ### 주의사항
 - 조사 결과를 **반드시 사용자에게 보여주고 확인 후** HTML에 반영
 - 기존에 채워진 데이터는 덮어쓰지 않음 (추가만)
-- 실제 예시 참조: `trips/2025-osaka/index.html`
+- 실제 예시 참조: `trips/2026-osaka/index.html`
 
 $ARGUMENTS
